@@ -1,16 +1,54 @@
-# fin2
+# Mobile News Application
 
-A new Flutter project.
+A Flutter mobile news application providing latest headlines, sports, economy, and weather updates with a clean and modern interface.
 
-## Getting Started
+## About the Project
 
-This project is a starting point for a Flutter application.
+This mobile application delivers real-time news across multiple categories including general headlines, sports, economy, and weather. Users can browse content by category and reach out via a built-in contact page.
 
-A few resources to get you started if this is your first Flutter project:
+## Technologies Used
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- **Flutter** — cross-platform mobile framework
+- **Dart** — programming language
+- **REST API** — live news and weather data fetching
+- **Material Design** — UI components
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Features
+
+- Latest headlines from multiple categories
+- Sports news feed
+- Economy and finance updates
+- Weather information
+- Contact page
+- Cross-platform support (Android & iOS)
+
+## Project Structure
+```
+├── lib/                  # Main Dart source code
+├── android/              # Android-specific files
+├── ios/                  # iOS-specific files
+├── web/                  # Web support files
+├── pubspec.yaml          # Dependencies
+└── analysis_options.yaml
+```
+
+## How to Run
+
+### 1. Install Flutter
+Follow the official guide at [flutter.dev](https://flutter.dev/docs/get-started/install)
+
+### 2. Install dependencies
+```bash
+flutter pub get
+```
+
+### 3. Run the application
+```bash
+flutter run
+```
+
+## Requirements
+
+- Flutter SDK 3.0+
+- Dart 3.0+
+- Android Studio or Xcode for device emulation
